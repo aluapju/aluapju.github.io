@@ -1,0 +1,41 @@
+/* AluaPJUnder 2027 anniversary design system */
+:root{color-scheme:dark;--apu-bg:#080b14;--apu-panel:#111827;--apu-text:#f3f6fc;--apu-muted:#a1acc0;--apu-line:rgba(190,205,235,.15);--apu-accent:#9bbcff}
+html,body{background:var(--apu-bg)!important;color:var(--apu-text)!important}
+body{font-family:Manrope,"Noto Sans TC","Microsoft JhengHei",sans-serif!important;line-height:1.7}
+body:before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse at 80% 12%,rgba(54,91,153,.18),transparent 42%),radial-gradient(ellipse at 10% 85%,rgba(27,102,119,.12),transparent 40%)}
+.navbar{position:sticky!important;top:0!important;left:auto!important;width:100%!important;height:76px!important;min-height:76px!important;padding:0 clamp(20px,6vw,88px)!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:22px!important;overflow:visible!important;background:rgba(8,11,20,.84)!important;border-bottom:1px solid var(--apu-line)!important;backdrop-filter:blur(18px);z-index:1000!important}
+.navbar .brand{font-size:16px!important;font-weight:800!important;color:#f4f6fb!important;letter-spacing:-.04em!important;margin:0!important}
+.navbar .nav-links,.navbar .primary-nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}
+.navbar a:not(.brand){color:#b7c2d5!important;font-size:12px!important;text-decoration:none!important;transition:color .2s,opacity .2s}
+.navbar a:hover{color:#fff!important;opacity:1!important}
+.navbar .menu-toggle{display:none}
+main.restore-page,main.download-page{width:min(100% - 48px,900px)!important;max-width:900px!important;margin:0 auto!important;padding:86px 0 100px!important}
+main.restore-page .title,main.download-page h1,.download-header h1{font-size:clamp(34px,5vw,58px)!important;font-weight:700!important;letter-spacing:-.055em!important;line-height:1.2!important;color:#f3f6fc!important}
+.restore-page .summary,.download-page .download-summary{margin-top:18px!important;color:#a1acc0!important;font-size:15px!important;line-height:1.9}
+.restore-section,.download-section,.release,.usage,.notice{margin-top:48px!important;padding-top:28px;border-top:1px solid var(--apu-line)}
+.restore-section h2,.download-section h2,.release h2,.usage h2,.notice h2{font-size:19px!important;font-weight:650!important;color:#edf2fb!important;letter-spacing:-.02em}
+.restore-section h3,.restore-step h3{color:#e5ecf8!important}
+.restore-section p,.restore-step p,.download-section p,.release p,.usage p,.notice p{color:#aeb9cb!important;font-size:14px!important;line-height:2!important}
+.restore-section strong,.restore-step strong{color:#f3f6fc!important}
+.restore-section a,.restore-step a{color:#a9c6ff!important;text-decoration:underline;text-underline-offset:4px}
+.restore-image{margin:42px 0!important;padding:22px;border:1px solid var(--apu-line);border-radius:16px;background:rgba(18,27,43,.72)}
+.restore-image img{border-radius:10px}
+.restore-image p,.restore-footer,.download-footer{color:#8290a6!important;font-size:12px!important}
+.restore-warning,.warning,.download-warning{margin-top:28px!important;padding:22px 24px!important;border:1px solid rgba(255,190,120,.28)!important;border-radius:14px!important;background:rgba(91,61,28,.13)!important}
+.restore-warning strong,.warning-title{color:#ffd39a!important}
+.command,pre,code{background:#0d1422!important;color:#c8d9f4!important;border:1px solid var(--apu-line)!important;border-radius:10px}
+.restore-page input,.restore-page textarea,.download-page input{width:100%;margin-top:9px;padding:13px 15px!important;border:1px solid var(--apu-line)!important;border-radius:10px!important;background:#0d1422!important;color:#f3f6fc!important;font:inherit!important;outline:none}
+.restore-page input:focus,.restore-page textarea:focus{border-color:#8eaff0!important}
+.restore-page button,.restore-page input[type=submit],.download-button{display:inline-flex!important;align-items:center;justify-content:center;padding:13px 20px!important;border:1px solid rgba(155,188,255,.45)!important;border-radius:10px!important;background:#dce8ff!important;color:#101827!important;font-size:13px!important;font-weight:700!important;cursor:pointer;text-decoration:none!important}
+.restore-page button:hover,.download-button:hover{opacity:.86!important}
+#build-status,#sdk-status,#error-status{color:#a1acc0!important;font-size:13px}
+#build-list,#sdk-list,#error-list{display:grid;gap:12px;margin-top:20px}
+#build-list .download-section,#sdk-list .release{margin:0!important;padding:22px!important;border:1px solid var(--apu-line);border-radius:14px;background:rgba(17,24,39,.68)}
+.error-item{display:block;padding:15px 18px;border:1px solid var(--apu-line);border-radius:10px;background:rgba(17,24,39,.68);color:#dce7fa!important;text-decoration:none!important;font-family:monospace;font-size:13px}
+.error-item:hover{border-color:rgba(155,188,255,.5)}
+.restore-footer,.download-footer{margin-top:65px!important;padding-top:24px;border-top:1px solid var(--apu-line)}
+.site-header{background:rgba(8,11,20,.84)!important;border-bottom:1px solid var(--apu-line)!important;backdrop-filter:blur(18px)}
+.page-exit{animation:apu-exit .32s ease forwards}
+@keyframes apu-exit{to{opacity:0;filter:blur(8px);transform:translateY(5px)}}
+@media(max-width:720px){.navbar{height:68px!important;min-height:68px!important;padding:0 18px!important}.navbar .menu-toggle{display:flex!important;flex-direction:column;gap:4px;border:1px solid var(--apu-line);background:#111827;border-radius:8px;padding:9px}.navbar .menu-toggle span{width:18px;height:1px;background:#dce6f7}.navbar .nav-links,.navbar .primary-nav{display:none;position:absolute;top:67px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 22px 20px;background:#090e19;border-bottom:1px solid var(--apu-line)}.navbar .nav-links.is-open,.navbar .primary-nav.is-open{display:flex}.navbar .nav-links a,.navbar .primary-nav a{padding:12px 0;border-bottom:1px solid rgba(190,205,235,.08)}main.restore-page,main.download-page{width:calc(100% - 40px)!important;padding-top:54px!important}.restore-section,.download-section{margin-top:34px!important;padding-top:22px}.restore-warning,.warning,.download-warning{padding:17px!important}}
+@media(prefers-reduced-motion:reduce){.page-exit{animation:none!important}*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
